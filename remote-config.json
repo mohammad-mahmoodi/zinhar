@@ -4,20 +4,12 @@
       "sku": "zinhar_plus_yearly",
       "durationDays": 365,
       "title": "اشتراک سالانه",
-      "price": "۲۹۹٬۰۰۰",
+      "price": "۲۸۰٬۰۰۰",
+      "comparePrice": "۴۲۰٬۰۰۰",
       "unit": "تومان / سال",
-      "meta": "معادل ماهی ۲۵٬۰۰۰ تومان",
-      "savings": "سه ماه رایگان نسبت به طرح ماهانه",
+      "meta": "معادل ماهی ۲۳٬۴۰۰ تومان",
+      "savings": "چهار ماه رایگان نسبت به طرح ماهانه",
       "showBadge": true
-    },
-    {
-      "sku": "zinhar_plus_semiannual",
-      "durationDays": 180,
-      "title": "اشتراک شش‌ماهه",
-      "price": "۲۱۰٬۰۰۰",
-      "unit": "تومان / شش ماه",
-      "meta": "معادل ماهی ۳۵٬۰۰۰ تومان",
-      "showBadge": false
     },
     {
       "sku": "zinhar_plus_monthly",
